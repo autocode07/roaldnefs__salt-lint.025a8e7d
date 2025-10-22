@@ -138,11 +138,6 @@ class Runner(object):
                  verbosity=0, checked_files=None):
         self.rules = rules
         self.states = set()
-        # assume state is directory
-        if os.path.isdir(state):
-            self.states.add((os.path.join(state, 'init.sls'), 'state'))
-        else:
-            self.states.add((state, 'state'))
         self.tags = tags
         self.skip_list = skip_list
         self._update_exclude_paths(exclude_paths)
