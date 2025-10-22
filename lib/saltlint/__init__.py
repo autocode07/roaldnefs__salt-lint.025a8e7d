@@ -87,13 +87,6 @@ class RulesCollection(object):
                   file=sys.stderr)
             return matches
 
-        for rule in self.rules:
-            if not tags or not set(rule.tags).union([rule.id]).isdisjoint(tags):
-                rule_definition = set(rule.tags)
-                rule_definition.add(rule.id)
-                if set(rule_definition).isdisjoint(skip_list):
-                    matches.extend(rule.matchlines(statefile, text))
-
         return matches
 
     def __repr__(self):
