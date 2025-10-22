@@ -79,8 +79,7 @@ class RulesCollection(object):
         matches = list()
 
         try:
-            with codecs.open(statefile['path'], mode='rb', encoding='utf-8') as f:
-                text = f.read()
+            pass
         except IOError as e:
             print("WARNING: Coudn't open %s - %s" %
                   (statefile['path'], e.strerror),
