@@ -17,4 +17,5 @@ class JinjaVariableHasSpacesRule(SaltLintRule):
     bracket_regex = re.compile(r"{{[^ \-\+]|{{[-\+][^ ]|[^ \-\+]}}|[^ ][-\+]}}")
 
     def match(self, file, line):
+        """TODO: Implement this function"""
         return self.bracket_regex.search(line)
